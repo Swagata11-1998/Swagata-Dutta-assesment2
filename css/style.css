@@ -209,6 +209,7 @@ nav,
   font-size: 26px;
   letter-spacing: 0.3em;
   margin-bottom: 15px;
+  color: var(--text-color);
 }
 .paragraph {
   font-family: "lato", sans-serif;
@@ -284,6 +285,9 @@ nav,
   max-width: 933px;
   margin: 100px 0 0 auto;
 }
+.service-content > .title-3 div {
+  color: var(--text-color);
+}
 .book-now {
   font-family: "Lato", sans-serif;
   font-size: 16px;
@@ -313,4 +317,47 @@ div {
 }
 .review-content > .card-p {
   color: var(--text-color);
+}
+/* review-card */
+.review-card {
+  padding: 46px 30px 60px 30px;
+  border-radius: 21px;
+  box-shadow: 0px 4px 44px rgba(0, 0, 0, 0.16);
+  position: relative;
+  max-width: 467px;
+  min-height: 376px;
+}
+.star-img img {
+  margin-bottom: 18px;
+}
+.card-txt {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  text-transform: capitalize;
+  color: var(--text-color);
+  font-size: 18px;
+  line-height: calc(34 / 18);
+  margin-bottom: 21px;
+}
+.user-id {
+  display: flex;
+  align-items: center;
+}
+.review-card .card-txt {
+  margin: 24px 0;
+  color: var(--deep-blue);
+}
+.user-img {
+  max-width: 39px;
+  max-height: 39px;
+  margin-right: 13px;
+}
+.quotation-mark {
+  right: 30px;
+  bottom: 20px;
+  position: absolute;
+}
+.quotation-mark img {
+  max-width: 109px;
+  max-height: 89px;
 }
